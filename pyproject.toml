@@ -90,7 +90,7 @@ exclude-newer-package = { shazamio-core = false }
 #  even outside the range, though the page below says otherwise. The artifacts
 #  may differ only in `Generator`, its `RECORD` hash and `requires`.
 #  https://docs.astral.sh/uv/concepts/build-backend/
-requires = ["uv_build>=0.13.0,<0.14"]
+requires = ["uv_build>=0.13.0,<0.15"]
 build-backend = "uv_build"
 
 # The package is a flat `shazamio/` directory, not the `src/` layout the backend
